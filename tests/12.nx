@@ -1,0 +1,10 @@
+// PRUEBA 12 - if anidado
+var nota = 85
+
+if(nota >= 90):
+    print("A")
+else:
+    if(nota >= 80):
+        print("B")
+    else:
+        print("C")

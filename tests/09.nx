@@ -1,0 +1,5 @@
+// PRUEBA 09 - Condicional if
+var edad = 20
+
+if(edad >= 18):
+    print("Mayor de edad")

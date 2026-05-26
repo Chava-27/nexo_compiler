@@ -1,0 +1,8 @@
+// PRUEBA 15 - Comentarios de una línea y multilínea
+/*
+  Este es un comentario
+  multilínea
+*/
+var x = 42
+// Este comentario debe ignorarse
+print(x)

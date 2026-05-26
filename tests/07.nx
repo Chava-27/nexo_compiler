@@ -1,0 +1,6 @@
+// PRUEBA 07 - Strings y concatenación
+var nombre = "Salvador"
+var apellido = "Vargas"
+
+print(nombre + " " + apellido)
+print("Hola " + nombre)

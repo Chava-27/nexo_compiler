@@ -1,0 +1,10 @@
+// PRUEBA 16 - Programa completo: factorial
+var n = 5
+var factorial = 1
+var i = 1
+
+for(i <= n):
+    factorial *= i
+    i++
+
+print_f("Factorial de", n, "es:", factorial)

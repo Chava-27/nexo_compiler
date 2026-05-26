@@ -1,0 +1,5 @@
+// PRUEBA 11 - Operador ternario con y sin ':'
+var x = 10
+
+if(x < 11): print(true) | print(false)
+if(x > 11) print(true) | print(false)

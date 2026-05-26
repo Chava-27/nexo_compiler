@@ -1,0 +1,49 @@
+# ==================================================
+# Python
+# ==================================================
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ==================================================
+# Entorno virtual
+# ==================================================
+.venv/
+venv/
+env/
+
+# ==================================================
+# Salidas generadas por el compilador
+# ==================================================
+# Reportes de debug (generados en cada compilación)
+debug/*/
+!debug/.gitkeep
+
+# Builds distribuibles (generados con "nexo build")
+dist/*/
+!dist/.gitkeep
+
+# ==================================================
+# Artefactos de PyInstaller (build del runtime)
+# ==================================================
+runtime/build/
+runtime/dist/
+
+# Conservar el exe pre-compilado del runtime
+# Si quieres versionarlo (recomendado para que "nexo build" funcione
+# sin que el usuario tenga que recompilar):
+!runtime/dist/runtime_launcher.exe
+
+# Archivos .spec generados automáticamente (ya tienes los tuyos)
+# Si quieres ignorar los que se auto-generan fuera de runtime/:
+# *.spec
+
+# ==================================================
+# Miscelánea
+# ==================================================
+*.log
+.DS_Store
+Thumbs.db

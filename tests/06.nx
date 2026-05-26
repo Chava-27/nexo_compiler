@@ -1,0 +1,6 @@
+// PRUEBA 06 - Operadores lógicos
+var verdadero = true
+var falso = false
+
+print(!verdadero)
+print(!falso)

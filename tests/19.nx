@@ -1,0 +1,44 @@
+
+// IMC
+/**
+*   Programa basico para le calculo de un
+*   IMC, estático
+*   Se esta usando un swicth
+**/
+
+const NOMBRE = "Salvador"
+var edad = 21
+var peso = 92.5
+var altura = 1.86
+
+var imc = peso/(altura*altura)
+
+swich(imc):
+    imc 0 range 16:
+        print("Desnutricón severa")
+
+    imc 16.1 range 18.4:
+        print("Desnutrición moderada")
+
+    imc 18.5 range 22:
+        print("Bajo peso")
+
+    imc 22.1 range 24.9:
+        print("Peso normal")
+
+    imc 25 range 29.9:
+        print("Sobrepeso")
+    
+    imc 30 range 34.9:
+        print("Obesidad tipo I")
+
+    imc 35 range 39.9:
+        print("Obesidad tipo II")
+        
+    imc 40:
+        print("Obsesidad tipo II")
+
+    default:
+        print("Ve y chekate wey")
+
+print(NOMBRE + " edad: " + edad + " su imc es: " + imc)

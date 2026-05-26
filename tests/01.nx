@@ -1,0 +1,12 @@
+// PRUEBA 01 - Variables y constantes
+var nombre = "Salvador"
+var edad = 21
+var altura = 1.75
+var activo = true
+const MAX = 100
+
+print(nombre)
+print(edad)
+print(altura)
+print(activo)
+print(MAX)

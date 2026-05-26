@@ -1,0 +1,6 @@
+// PRUEBA 02 - Declaración múltiple de variables
+var a = 1, b = 2, c = 3
+
+print(a)
+print(b)
+print(c)

@@ -1,0 +1,4 @@
+func saludar(nombre):
+    print(nombre)
+
+saludar("Salvador")

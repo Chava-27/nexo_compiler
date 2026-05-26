@@ -1,0 +1,7 @@
+// PRUEBA 08 - print_f con múltiples argumentos
+var nombre = "Salvador"
+var edad = 21
+
+print_f("Nombre:", nombre)
+print_f("Edad:", edad)
+print_f("Datos:", nombre, edad)

@@ -1,0 +1,12 @@
+
+var numero = 200
+
+swich(numero):
+    numero 200:
+        print("El valor es exacto")
+
+    numero 10 range 20:
+        print("Esta dentro del rango")
+
+    default:
+        print("Valor por default")

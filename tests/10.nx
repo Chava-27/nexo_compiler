@@ -1,0 +1,7 @@
+// PRUEBA 10 - Condicional if/else
+var x = 5
+
+if(x > 10):
+    print("grande")
+else:
+    print("chico")

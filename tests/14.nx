@@ -1,0 +1,9 @@
+// PRUEBA 14 - for con var e inicializador
+var suma = 0
+var i = 1
+
+for(i <= 5):
+    suma += i
+    i++
+
+print(suma)
